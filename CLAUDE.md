@@ -241,6 +241,8 @@ for errors and amber for unsure lines stay. Use these tokens rather than Tailwin
   (issues, PRs, comments) needs the owner's explicit go-ahead. PR #1 there offers speaker separation from the
   `speaker-separation` branch, which was rebuilt by hand from upstream `main` — so syncing upstream into this
   fork needs care (`git merge -s ours` only if upstream equals the merged PR exactly).
+- The first footer line is the signature shared by all of Prompt Agency's free tools, specified in the promptagency-se
+  repo, `PLAN.md` item 13. Change it there first, then in every tool.
 - Keep Anders Bjarby's credit visible (README intro, app footer, `LICENSE`) — MIT requires the notice.
 - The README is for users first, then self-hosters and developers: features, privacy, getting started and
   short summaries. Technical detail goes in `docs/` (`hosting.md`, `speaker-separation.md`,
