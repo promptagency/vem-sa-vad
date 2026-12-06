@@ -117,7 +117,7 @@ const sv = {
       {
         q: "Kostar det något?",
         a: [
-          "Nej. Vem sa vad? är gratis och har öppen källkod (MIT-licens). Den bygger på Bjarbys Transcriber av Anders Bjarby och utvecklas av Micke Quick på Prompt Agency.",
+          "Nej. Vem sa vad? är gratis och har öppen källkod (MIT-licens). Den bygger på Bjarbys Transcriber av Anders Bjarby och utvecklas av Prompt Agency.",
         ],
       },
     ] as { q: string; a: string[]; list?: string[]; link?: { href: string; label: string } }[],
@@ -535,7 +535,7 @@ const en: Strings = {
       {
         q: "Does it cost anything?",
         a: [
-          "No. Vem sa vad? is free and open source (MIT licence). It is based on Bjarbys Transcriber by Anders Bjarby and developed by Micke Quick at Prompt Agency.",
+          "No. Vem sa vad? is free and open source (MIT licence). It is based on Bjarbys Transcriber by Anders Bjarby and developed by Prompt Agency.",
         ],
       },
     ],
