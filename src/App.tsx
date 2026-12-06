@@ -928,23 +928,26 @@ export default function App() {
 
       <footer className="mt-12 border-t border-[var(--color-border)] pt-6 text-center text-xs text-neutral-500">
         <p>
-          <strong className="font-semibold text-neutral-300">Vem sa vad?</strong> {t.footer.by}{" "}
+          {/* Prompt Agency's shared signature for its free tools (promptagency-se, PLAN.md item 13).
+              UTM tags, since the site sends no referrer. */}
+          <strong className="font-semibold text-neutral-300">Vem sa vad?</strong> {t.footer.freeToolFrom}{" "}
           <a
-            href="https://mickequick.se"
+            href="https://promptagency.se/?utm_source=vem-sa-vad&utm_medium=verktyg"
             className="font-medium text-neutral-300 underline-offset-2 hover:underline"
             target="_blank"
             rel="noreferrer"
           >
-            Micke Quick
+            Prompt Agency<span className="sr-only"> {t.footer.newTab}</span>
           </a>
-          ,{" "}
+          .{" "}
           <a
-            href="https://promptagency.se"
+            href="https://promptagency.se/verktyg?utm_source=vem-sa-vad&utm_medium=verktyg"
             className="font-medium text-neutral-300 underline-offset-2 hover:underline"
             target="_blank"
             rel="noreferrer"
           >
-            Prompt Agency
+            {t.footer.moreTools}
+            <span className="sr-only"> {t.footer.newTab}</span>
           </a>{" "}
           ·{" "}
           <a

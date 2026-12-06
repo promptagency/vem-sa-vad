@@ -245,7 +245,9 @@ const sv = {
   saveFailed:
     "Webbläsaren vägrade spara en transkription (ett privat fönster, eller lagringen är full eller blockerad), så den kan saknas efter en omladdning. Ladda ned det du vill behålla.",
   footer: {
-    by: "av",
+    freeToolFrom: "är ett gratisverktyg från",
+    moreTools: "Fler gratisverktyg",
+    newTab: "(öppnas i ny flik)",
     source: "Källkod på GitHub",
     basedOn: "Bygger på",
     byAuthor: "av",
@@ -660,7 +662,9 @@ const en: Strings = {
   saveFailed:
     "This browser refused to save a transcript (a private window, or storage is full or blocked), so it may be missing after a reload. Download anything you want to keep.",
   footer: {
-    by: "by",
+    freeToolFrom: "is a free tool from",
+    moreTools: "More free tools",
+    newTab: "(opens in a new tab)",
     source: "Source on GitHub",
     basedOn: "Based on",
     byAuthor: "by",
